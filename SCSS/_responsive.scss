@@ -1,0 +1,26 @@
+@use 'variables' as *;
+@use 'components' as *;
+
+@media (max-width: 992px) {
+  .page-layout {
+    grid-template-columns: 1fr;
+    grid-template-areas: 
+      "main"
+      "sidebar";
+    gap: $spacing-md;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: $spacing-sm;
+    padding: $spacing-sm;
+    text-align: center;
+  }
+
+  .hero {
+    min-height: 250px;
+    padding: $spacing-lg $spacing-sm;
+  }
+}
